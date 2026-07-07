@@ -19,15 +19,29 @@ export function CtaBannerSection() {
       <div className="absolute inset-0 bg-[rgb(23_49_40_/_0.7)]" />
 
       <div
-        className="relative mx-auto grid w-full max-w-[73.75rem] gap-8 px-5 text-white sm:px-6 md:grid-cols-[1fr_auto] md:items-center lg:px-8"
+        className="relative mx-auto grid w-full max-w-[73.75rem] gap-8 px-5 text-center text-white sm:px-6 md:grid-cols-[1fr_auto] md:items-center md:text-left lg:px-8"
         data-scroll-reveal
       >
         <div>
-          <h2 className="type-section-title break-keep leading-[1.35] tracking-[-0.055em]">
-            욕실 리모델링, 어디서부터 시작할지 고민된다면
+          <h2 className="type-hero-title break-keep leading-[1.35] tracking-[-0.055em]">
+            <span className="md:hidden">
+              욕실 리모델링,
+              <br />
+              어디서부터 시작할지 고민된다면
+            </span>
+            <span className="hidden md:inline">
+              욕실 리모델링, 어디서부터 시작할지 고민된다면
+            </span>
           </h2>
           <p className="type-section-description mt-4 break-keep leading-[1.8] text-white/88">
-            전화, 문자, 방문 상담으로 필요한 시공 범위와 진행 방향을 안내드립니다.
+            <span className="md:hidden">
+              전화, 문자, 방문 상담으로 필요한
+              <br />
+              시공 범위와 진행 방향을 안내드립니다.
+            </span>
+            <span className="hidden md:inline">
+              전화, 문자, 방문 상담으로 필요한 시공 범위와 진행 방향을 안내드립니다.
+            </span>
           </p>
         </div>
 

@@ -115,10 +115,10 @@ export function ServiceSection() {
           </p>
         </div>
 
-        <div className="mt-12 grid gap-y-10 md:grid-cols-4 md:gap-y-0" data-stagger-group>
+        <div className="mt-12 grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-4 md:gap-x-0 md:gap-y-0" data-stagger-group>
           {servicePoints.map((point, index) => (
             <article
-              className="relative px-5 text-center md:px-7"
+              className="relative px-2 text-center md:px-7"
               data-stagger-item
               key={point.title}
             >
@@ -129,13 +129,13 @@ export function ServiceSection() {
                 />
               ) : null}
               <ServicePointIcon
-                className="mx-auto h-16 w-16 text-[var(--color-text-strong)]"
+                className="mx-auto h-14 w-14 text-[var(--color-text-strong)] md:h-16 md:w-16"
                 icon={point.icon}
               />
-              <h3 className="type-card-title mt-6 tracking-[-0.03em] text-[var(--color-text-strong)]">
+              <h3 className="type-card-title mt-5 tracking-[-0.03em] text-[var(--color-text-strong)] md:mt-6">
                 {point.title}
               </h3>
-              <p className="type-card-description mx-auto mt-4 max-w-[13rem] break-keep leading-[1.65] text-[var(--color-text-body)]">
+              <p className="type-card-description mx-auto mt-3 max-w-[11rem] break-keep leading-[1.65] text-[var(--color-text-body)] md:mt-4 md:max-w-[13rem]">
                 {point.description}
               </p>
             </article>

@@ -5,7 +5,10 @@ import { siteConfig } from "@/lib/site-config";
 
 export function SiteHeader() {
   return (
-    <header className="sticky top-0 z-40 bg-[var(--color-primary)] shadow-[0_0.5rem_2rem_rgb(34_72_66_/_0.14)]">
+    <header
+      className="sticky top-0 z-40 bg-[var(--color-primary)] shadow-[0_0.5rem_2rem_rgb(34_72_66_/_0.14)]"
+      data-site-header
+    >
       <div className="mx-auto flex min-h-[4.25rem] w-full max-w-[73.75rem] items-stretch">
         <Link
           aria-label={`${siteConfig.brandName} 홈`}

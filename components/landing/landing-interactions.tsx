@@ -17,6 +17,31 @@ export function LandingInteractions() {
     const cleanups: Array<() => void> = [];
 
     const context = gsap.context(() => {
+      const header = document.querySelector<HTMLElement>("[data-site-header]");
+      let isHeaderHidden = false;
+
+      if (header) {
+        ScrollTrigger.create({
+          start: 80,
+          end: "max",
+          onUpdate: (self) => {
+            const shouldHide = self.direction === 1 && self.scroll() > 120;
+
+            if (shouldHide === isHeaderHidden) {
+              return;
+            }
+
+            isHeaderHidden = shouldHide;
+            gsap.to(header, {
+              yPercent: shouldHide ? -110 : 0,
+              duration: 0.32,
+              ease: "power2.out",
+              overwrite: true,
+            });
+          },
+        });
+      }
+
       gsap.from("[data-hero-shell]", {
         autoAlpha: 0,
         scale: 0.96,

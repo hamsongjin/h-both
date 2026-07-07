@@ -44,7 +44,7 @@ export function BeforeAfterSection() {
           </p>
         </div>
 
-        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4 lg:gap-7" data-stagger-group>
+        <div className="mt-12 grid grid-cols-2 gap-4 lg:grid-cols-4 lg:gap-7" data-stagger-group>
           {galleryItems.map((item) => (
             <article
               className="overflow-hidden rounded-[0.5rem] bg-white shadow-[0_1.25rem_2.5rem_rgb(0_0_0_/_0.12)]"
@@ -52,16 +52,16 @@ export function BeforeAfterSection() {
               data-stagger-item
               key={item.title}
             >
-              <div className="relative aspect-[1.08] overflow-hidden">
+              <div className="relative aspect-[1.18] overflow-hidden sm:aspect-[1.08]">
                 <Image
                   alt={item.title}
                   className="soft-image object-cover transition-transform duration-500 hover:scale-105"
                   fill
-                  sizes="(min-width: 1024px) 17rem, (min-width: 640px) 45vw, 90vw"
+                  sizes="(min-width: 1024px) 17rem, (min-width: 640px) 45vw, 45vw"
                   src={item.image}
                 />
               </div>
-              <div className="px-6 pb-7 pt-6">
+              <div className="px-4 pb-5 pt-4 md:px-6 md:pb-7 md:pt-6">
                 <h3 className="type-card-title tracking-[-0.03em] text-[var(--color-text-strong)]">
                   {item.title}
                 </h3>

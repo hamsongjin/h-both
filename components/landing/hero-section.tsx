@@ -36,13 +36,23 @@ export function HeroSection() {
                 data-hero-reveal
                 id="hero-title"
               >
-                {siteConfig.hero.title}
+                <span className="md:hidden">
+                  매일의 욕실을
+                  <br />
+                  더 밝고 편안하게
+                </span>
+                <span className="hidden md:inline">{siteConfig.hero.title}</span>
               </h1>
               <p
                 className="type-hero-description mx-auto mt-3 max-w-[19rem] break-all leading-[1.8] text-white/88 md:max-w-[34rem] md:break-normal"
                 data-hero-reveal
               >
-                {siteConfig.hero.description}
+                <span className="md:hidden">
+                  인천 · 서울 · 경기
+                  <br />
+                  욕실 상담을 전화로 안내드립니다.
+                </span>
+                <span className="hidden md:inline">{siteConfig.hero.description}</span>
               </p>
               <div
                 className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row"
